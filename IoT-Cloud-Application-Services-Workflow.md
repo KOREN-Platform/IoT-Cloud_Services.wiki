@@ -6,4 +6,4 @@ IoT-Cloud Application Services Workflow
 
 Related Repository 
 --------------------------------
-https://github.com/KOREN-Platform/Services/tree/master/IoT_Cloud_Service_Workflow|
+https://github.com/KOREN-Platform/Services/tree/master/IoT_Cloud_Service_Workflow
